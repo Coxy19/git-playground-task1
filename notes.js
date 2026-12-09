@@ -27,6 +27,7 @@ function main() {
       }
       break;
     }
+ node notes.js add <text>     
     case "delete": {
       const id = Number(rest[0]);
       const ok = store.remove(id);
