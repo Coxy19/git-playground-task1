@@ -18,3 +18,9 @@ The crash is fixed in this branch: `loadNotes()` is now `load()`.
 ## Reflection
 
 Claude caught the stray `APP_NAME` change in `config.js`. It also caught that my `store.js` edit called a function that doesn't exist and crashed the app, and that I never actually renamed a variable, so my prediction was wrong about that.
+Claude's Summary
+Added a helper function in notes.js.
+Renamed the variable notes to savedNotes in lib/store.js.
+Found an additional change in config.js that appears unrelated to the main update.
+Reflection
+Claude correctly identified the helper function and the variable rename. It also flagged the extra change in config.js as a possible unintended edit, which was the stray change I had added for the exercise.
