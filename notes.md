@@ -17,4 +17,4 @@ Things that look unintended:
 
 Claude caught the stray `APP_NAME` change in `config.js`. It also caught two bugs I'd introduced in `store.js`: a call to a function that doesn't exist, and a rename I only half finished, which broke deleting notes.
 
-The extra line I added at the end of `lib/store.js`, `const savedNotes = loadNotes();`, also looked like a stray edit: its value was never used anywhere. Claude flagged it as unintended, as well as spotting that `loadNotes()` doesn't exist. It was first changed to `load()` to stop the crash, then removed, so it's no longer in the code.
+The line const savedNotes = load(); in lib/store.js was the intentionally planted stray change for this exercise. The variable was never used, and Claude correctly identified it as a potentially unintended edit.
