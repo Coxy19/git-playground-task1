@@ -40,3 +40,6 @@ function main() {
 }
 
 main();
+function formatTimestamp() {
+  return new Date().toLocaleString();
+}
